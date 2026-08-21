@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>It's my babyyyyyy (mx) 💕</title>
+</head>
+
+<body>
+
+    <h1>Hiiii maxx, it's the first time i am calling u that btw💕</h1>
+
+    <p>I have a question for you...</p>
+
+    <h2>Do u love me and would like to marry me? 😊</h2>
+
+    <button onclick="yesAnswer()">YES 💕</button>
+    <button onclick="noAnswer()">NO 😭</button>
+
+    <p id="answer"></p>
+
+    <div id="nextQuestion"></div>
+
+
+    <script>
+
+        function yesAnswer() {
+            document.getElementById("answer").textContent =
+                "YAYYY! 🥳💕";
+
+            document.getElementById("nextQuestion").innerHTML = `
+                <h2>How many years have we been together? 😊</h2>
+
+                <button onclick="twoYears()">2 years 💕</button>
+                <button onclick="threeYears()">3 years 💕</button>
+            `;
+        }
+
+
+        function noAnswer() {
+            document.getElementById("answer").textContent =
+                "Okayyy 😭 Thanks for being honest!";
+        }
+
+
+        function twoYears() {
+            document.getElementById("answer").textContent =
+                "You got it. So proud of you! 🥰💕";
+        }
+
+
+        function threeYears() {
+            document.getElementById("answer").textContent =
+                "Hmmmm... 🤔😂";
+        }
+
+    </script>
+
+</body>
+
+</html>
